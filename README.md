@@ -71,7 +71,7 @@ categoried-document/
 1. **Kloning repository ini:**
 
    ```bash
-   git clone [https://github.com/SpringyRetzy/categoried-document.git](https://github.com/SpringyRetzy/categoried-document.git)
+   git clone [https://github.com/AzHSS/categoried-document.git](https://github.com/AzHSS/categoried-document.git)
    cd categoried-document
    ```
 
